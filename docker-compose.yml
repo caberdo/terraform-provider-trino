@@ -81,7 +81,7 @@ services:
         condition: service_healthy
 
   test:
-    image: golang:1.27.4
+    image: golang:1.27.5
     volumes:
       - .:/app
       - go-modules:/go/pkg/mod
