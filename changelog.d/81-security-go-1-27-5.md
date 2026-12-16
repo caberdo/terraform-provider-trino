@@ -1,0 +1,1 @@
+Build with Go 1.27.5, carrying the standard-library fixes for GO-2026-7037, GO-2026-7038, GO-2026-7039, GO-2026-7049, GO-2026-7051 and GO-2026-7052 reported by `govulncheck`, and move `golang.org/x/net` to v0.64.0 for GO-2026-7051. The acceptance harness image follows the module toolchain.

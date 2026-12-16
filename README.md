@@ -27,7 +27,7 @@ known limitation.
 | 🔍 **Read-back you can audit** | Every `Read` claims only what it can prove; the [read-back matrix](#read-back-matrix) records what each resource detects, and unreadable attributes are preserved from state rather than zeroed |
 | 🔐 **Every Trino auth mode** | `none`, `basic`, `jwt`, `oauth2` and `kerberos`, over TLS or mTLS, with every provider attribute also readable from a `TRINO_*` environment variable |
 | 🧪 **Tested against real Trino** | Unit tests for every package, protocol tests through a fake coordinator, plus Docker acceptance tests against the six Trino releases in [`.github/trino-versions.txt`](./.github/trino-versions.txt) |
-| ⚡ **Modern internals** | terraform-plugin-framework, plugin protocol 6.0, Terraform 1.9 or later, Go 1.27.4 |
+| ⚡ **Modern internals** | terraform-plugin-framework, plugin protocol 6.0, Terraform 1.9 or later, Go 1.27.5 |
 
 ## Contents
 
@@ -106,7 +106,7 @@ is a working module that manages one of each resource against a local coordinato
 |---|---|
 | Terraform | 1.9 or later (plugin protocol 6.0); also available for [OpenTofu](https://search.opentofu.org/provider/caberdo/trino) |
 | Trino | **476** or later — the minimum supported server. The CI window lives in [`.github/trino-versions.txt`](./.github/trino-versions.txt) |
-| Go (to build from source) | 1.27.4 (the version in [`go.mod`](go.mod)); installing a published release needs neither Go nor the source tree |
+| Go (to build from source) | 1.27.5 (the version in [`go.mod`](go.mod)); installing a published release needs neither Go nor the source tree |
 
 ### Supported Trino versions
 
